@@ -43,8 +43,18 @@ Exemple:
 
 def sum_odd_numbers(list_numbers):
     # Write here your code
-    pass
-
+    
+    list_odd_numbers = []
+    
+    for for i in list_numbers:
+        
+        if i < 0:
+            raise ValueError ("No pot haver-hi números negatius")
+        if i % 2 != 0:
+            list_odd_numbers.append (i)
+    
+    return list_odd_numbers
+    
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
-# print(sum_odd_numbers([1, 2, 3, 4, 5, 10, 21, 100]))
+ print(sum_odd_numbers([1, 2, 3, 4, 5, 10, 21, 100]))
