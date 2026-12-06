@@ -48,7 +48,7 @@ def fibonacci(fibonacci_number):
     else:
         return fibonacci(fibonacci_number-1) + fibonacci(fibonacci_number-2)
 
-    print(fibonacci(6))
+    print(fibonacci(10))
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
