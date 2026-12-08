@@ -62,12 +62,29 @@ Exemple:
 '''
 
 
+import statistics
+
 import numpy as np
 
 def results(list_numbers):
     # Write here your code
-    pass
+
+    # Càlcul de la mitjana i la desviació estàndard
+    mitjana = statistics.mean(list_numbers)
+    desviacio = statistics.pstdev(list_numbers)  # Desviació estàndard mostral (N-1)
+    
+    # Mostrem els resultats per pantalla
+    print(f"Entrada:\n {list_numbers}\n")
+    print(f"Sortida:\n")
+    print(f"Mitjana: {mitjana:.2f}")
+    print(f"Desviació estàndard: {desviacio:.2f}")
+
+    return (mitjana, desviacio)  # Retornem la mitjana i la desviació estàndard
+
+
+
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
-# results([1, 2, 10, -5, 0, 9.55, 74.825, 55, 8, 42])
+results([1, 2, 10, -5, 0, 9.55, 74.825, 55, 8, 42])
+
