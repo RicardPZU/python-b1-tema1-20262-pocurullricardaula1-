@@ -48,7 +48,8 @@ def sum_odd_numbers(list_numbers):
     suma_odd = 0
     
     for i in list_numbers:
-        
+        if not isinstance(i, int):
+            raise ValueError("Numbers in the list must be integer.")
         if i < 0:
             raise ValueError ("No pot haver-hi números negatius")
         if i % 2 != 0:
