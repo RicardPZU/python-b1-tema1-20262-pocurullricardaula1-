@@ -40,6 +40,11 @@ Exemple:
 '''
 
 def fibonacci(fibonacci_number):
+
+    if type(fibonacci_number) != int:
+        raise ValueError ("El valor ha de ser un número enter")
+    if fibonacci_number < 0:
+        raise ValueError ("No pot haver-hi números negatius")
     # Write here your code
     if fibonacci_number == 0:
         return 0
@@ -48,7 +53,7 @@ def fibonacci(fibonacci_number):
     else:
         return fibonacci(fibonacci_number-1) + fibonacci(fibonacci_number-2)
 
-    print(fibonacci(10))
+print(fibonacci(5))
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
