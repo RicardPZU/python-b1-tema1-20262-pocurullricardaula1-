@@ -31,10 +31,18 @@ Exemple:
 
 '''
 
+from matplotlib import text
+
+
 def invert_text(text_chain:str):
     # Write here your code
-    pass
+    
+    text_invers = text_chain[::-1]
+
+    return text_invers
+
+
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
-# print(invert_text("Hello world!"))
+print(invert_text("Hello world!"))
