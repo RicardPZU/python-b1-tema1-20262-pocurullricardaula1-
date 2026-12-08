@@ -45,6 +45,7 @@ def sum_odd_numbers(list_numbers):
     # Write here your code
     
     list_odd_numbers = []
+    suma_odd = 0
     
     for i in list_numbers:
         
@@ -52,9 +53,10 @@ def sum_odd_numbers(list_numbers):
             raise ValueError ("No pot haver-hi números negatius")
         if i % 2 != 0:
             list_odd_numbers.append (i)
+            suma_odd += i
     
-    return list_odd_numbers
+    return suma_odd
     
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
-print(sum_odd_numbers([1, 2, 3, 4, 5, 10, 21, 100]))
+print(sum_odd_numbers([1, 2, 3, 4, 7, 10, 21, 100]))
