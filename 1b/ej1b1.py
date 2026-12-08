@@ -36,8 +36,14 @@ Exemple:
 
 def obtain_max(list_numbers):
     # Write here your code
-    pass
+    if len(list_numbers) == 0:
+        raise ValueError("La llista està buida") 
+    else:
+        maxim = max(list_numbers)  # Raise an error if the list is empty
+    return maxim  # Return None if the list is empty
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
-# print(obtain_max([1, 45, 87, 21, 0, 23, 28]))
+print(obtain_max([1, 45, 87, 21, 0, 23, 28]))
+#print(obtain_max([-5, -1, -3, -4]))
+#print(obtain_max([]))
