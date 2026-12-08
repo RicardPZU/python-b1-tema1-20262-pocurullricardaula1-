@@ -46,7 +46,7 @@ def sum_odd_numbers(list_numbers):
     
     list_odd_numbers = []
     
-    for for i in list_numbers:
+    for i in list_numbers:
         
         if i < 0:
             raise ValueError ("No pot haver-hi números negatius")
