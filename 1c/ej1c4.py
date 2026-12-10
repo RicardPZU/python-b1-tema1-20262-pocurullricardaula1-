@@ -45,6 +45,9 @@ def is_palindrome(word):
     word_inversa = word[::-1]
     if word == word_inversa:
         return True
+    else:
+        return False
+    
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
