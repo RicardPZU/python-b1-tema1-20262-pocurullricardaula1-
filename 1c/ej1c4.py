@@ -42,7 +42,9 @@ Exemple:
 
 def is_palindrome(word):
     # Write here your code
-    pass
+    word_inversa = word[::-1]
+    if word == word_inversa:
+        return True
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
@@ -50,5 +52,5 @@ def is_palindrome(word):
 # word = "level"
 # print(f"Is '{word}' word palindrome?", is_palindrome(word))
 #
-# word = "juan"
-# print(f"Is '{word}' word palindrome?", is_palindrome(word))
+word = "racecar"
+print(f"Is '{word}' word palindrome?", is_palindrome(word))
